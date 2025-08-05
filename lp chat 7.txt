@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jak łatwo wygrać z odchudzaniem — Kurs Hipnozy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #f0f4ff, #f8f4fb);
+    }
+  </style>
+</head>
+<body class="text-gray-800 font-sans">
+  <!-- Hero Section -->
+  <section class="py-20 px-6 text-center bg-gradient-to-br from-purple-50 via-blue-100 to-emerald-50 relative">
+    <div class="max-w-4xl mx-auto relative">
+      <div class="flex flex-col items-center mb-6">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-indigo-800 leading-tight text-center">
+          Jak łatwo wygrać z odchudzaniem.<br> Zmień życie dzięki hipnozie
+        </h2>
+        <img src="/mnt/data/Untitled design.png" alt="Hypnobalance Logo" class="h-20 w-auto mt-4">
+      </div>
+      <p class="text-xl text-gray-700 text-center mb-8">
+        Trzy nagrania hipnotyczne, które pomogą Ci przestać sabotować swoje wysiłki oraz pomogą zbudować zdrowe nawyki i pokochać aktywność fizyczną.
+      </p>
+      <div class="text-center">
+        <a href="#purchase" class="inline-block bg-rose-400 text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:bg-rose-500 transition">
+          Kup teraz i zacznij transformację
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="bg-gradient-to-b from-emerald-50 via-indigo-50 to-purple-50 py-16 px-6 text-gray-800">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-semibold text-center text-indigo-800 mb-12">
+        Co zyskasz dzięki tym nagraniom?
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 1. Dotarcie do źródeł trudności w odchudzaniu</h3>
+          <p class="mt-2">Odkryjesz nieświadome mechanizmy, które sabotują Twoje działania.</p>
+          <p class="mt-1">Zyskasz nowe zrozumienie siebie – przestaniesz się obwiniać, a zaczniesz wspierać.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 2. Naturalna zmiana nawyków żywieniowych</h3>
+          <p class="mt-2">Zaczniesz podejmować zdrowsze wybory bez wysiłku i kontroli – Twoja podświadomość zrobi to za Ciebie.</p>
+          <p class="mt-1">Przestaniesz objadać się impulsywnie, odczujesz więcej sytości i lekkości po jedzeniu.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 3. Większa motywacja do ruchu i działania</h3>
+          <p class="mt-2">Zamiast zmuszać się do ćwiczeń, poczujesz autentyczną chęć ruchu – bo Twoje ciało zacznie samo się o to dopominać.</p>
+          <p class="mt-1">Aktywność fizyczna stanie się źródłem przyjemności, nie karą.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 4. Głębokie odprężenie i spokój emocjonalny</h3>
+          <p class="mt-2">Nagrania hipnotyczne działają jak terapeutyczny relaks dla ciała i umysłu – obniżają poziom stresu, napięcia i niepokoju.</p>
+          <p class="mt-1">Dzięki temu łatwiej będzie Ci podejmować zdrowe decyzje bez chaosu emocji.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 5. Zwiększenie wiary w siebie i wytrwałości</h3>
+          <p class="mt-2">Zaczniesz widzieć siebie jako osobę, która potrafi osiągnąć trwałą zmianę, nawet jeśli wcześniej się nie udawało.</p>
+          <p class="mt-1">Rozwiniesz w sobie nową tożsamość – osoby, która dba o siebie z lekkością i troską.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold text-emerald-700">✅ 6. Zmiana relacji z własnym ciałem</h3>
+          <p class="mt-2">Zamiast patrzeć na siebie z krytyką i niechęcią, zaczniesz budować relację opartą na akceptacji, szacunku i wdzięczności.</p>
+          <p class="mt-1">To właśnie taka relacja z ciałem pozwala podejmować lepsze decyzje, bez presji i wstydu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Get Section -->
+  <section class="bg-white py-20 px-6 text-gray-800">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-semibold text-center text-indigo-800 mb-6">Co otrzymujesz w kursie?</h2>
+      <p class="text-xl text-center text-gray-700 mb-12 italic">
+        3 transformujące nagrania hipnotyczne – bez diet, bez przymusu, z szacunkiem do siebie
+      </p>
+      <div class="bg-indigo-50 rounded-xl p-8 mb-12">
+        <p class="text-lg leading-relaxed text-gray-800">
+          Ten kurs to gotowy zestaw 3 profesjonalnych nagrań hipnotycznych, które możesz słuchać we własnym tempie, gdziekolwiek jesteś.
+          Nagrania prowadzone są łagodnym głosem, wprowadzają w stan głębokiego relaksu i uruchamiają procesy zmiany na poziomie podświadomym.
+          <strong>Wystarczy tylko założyć słuchawki i pozwolić sobie na 15–25 minut dziennie.</strong>
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white shadow-md rounded-xl p-6">
+          <div class="text-2xl mb-3">🎧 Nagranie 1</div>
+          <h3 class="text-xl font-semibold text-emerald-700 mb-2">Odkryj przyczyny, które zatrzymują Twoje odchudzanie</h3>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>Pomaga zidentyfikować ukryte blokady, lęki i przekonania</li>
+            <li>Zmieniasz relację z jedzeniem z wroga na przyjaciela</li>
+            <li>Czujesz, jak napięcie odpuszcza, a Ty zaczynasz ufać sobie na nowo</li>
+          </ul>
+          <p class="mt-3 text-sm text-gray-500">⏱ Czas trwania: ok. 20 minut</p>
+        </div>
+        <div class="bg-white shadow-md rounded-xl p-6">
+          <div class="text-2xl mb-3">🎧 Nagranie 2</div>
+          <h3 class="text-xl font-semibold text-emerald-700 mb-2">Zmień nawyki żywieniowe bez walki</h3>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>Tworzysz nowe ścieżki nawyków, które służą Twojemu ciału</li>
+            <li>Jedzenie przestaje być formą pocieszenia</li>
+            <li>Twoje decyzje stają się łatwe, intuicyjne, naturalne</li>
+          </ul>
+          <p class="mt-3 text-sm text-gray-500">⏱ Czas trwania: ok. 22 minuty</p>
+        </div>
+        <div class="bg-white shadow-md rounded-xl p-6">
+          <div class="text-2xl mb-3">🎧 Nagranie 3</div>
+          <h3 class="text-xl font-semibold text-emerald-700 mb-2">Obudź motywację do ruchu i działania</h3>
+          <ul class="list-disc list-inside text-gray-700">
+            <li>Wzmacniasz naturalną potrzebę ruchu bez przymusu</li>
+            <li>Odnajdujesz radość w aktywności fizycznej</li>
+            <li>Każdy krok przybliża Cię do lżejszej wersji siebie</li>
+          </ul>
+          <p class="mt-3 text-sm text-gray-500">⏱ Czas trwania: ok. 18 minut</p>
+        </div>
+      </div>
+      <div class="bg-purple-50 rounded-xl shadow-md p-8 mt-16 text-center">
+        <h3 class="text-xl font-bold text-indigo-800 mb-4">💾 Otrzymujesz wszystko od razu po zakupie</h3>
+        <p class="text-lg text-gray-700 mb-6 max-w-3xl mx-auto">
+          Zaraz po dokonaniu płatności otrzymasz natychmiastowy dostęp do wszystkich nagrań hipnotycznych oraz bonusowych materiałów.<br><br>
+          Pliki możesz zapisać na swoim telefonie, komputerze lub tablecie i słuchać ich wtedy, gdy będzie Ci najwygodniej – w ciszy, spokoju, bez pośpiechu.<br><br>
+          Nie musisz nic instalować, zakładać kont ani czekać na dostęp.<br>
+          <strong>Cały kurs masz od razu u siebie – na zawsze.</strong>
+        </p>
+        <a href="#purchase" class="inline-block bg-rose-500 text-white font-semibold px-10 py-4 rounded-full shadow-lg hover:bg-rose-600 transition">
+          Kup teraz i zacznij transformację
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-white text-gray-500 text-center py-6 border-t mt-12">
+    <p>&copy; 2025 Hypnobalance. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>
